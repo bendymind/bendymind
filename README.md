@@ -32,4 +32,4 @@ I am a **Subject Matter Expert** and **Content Strategist** bridging the gap bet
 
 ---
 ### 📫 Let's Connect
-I prioritize security and professional boundaries. If you'd like to collaborate or discuss AI data projects, please reach out via **LinkedIn** [link your profile here] rather than email.
+I prioritize security and professional boundaries. If you'd like to collaborate or discuss AI data projects, please reach out via https://www.linkedin.com/in/melissa-victoria-tyson/ rather than email.
